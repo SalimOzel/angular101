@@ -50,3 +50,13 @@ li {
   color: #777;
   text-align: center;
 }
+
+.gorev-metni {
+  cursor: pointer;
+  flex: 1;
+}
+
+.tamamlandi {
+  text-decoration: line-through;
+  color: #888;
+}
