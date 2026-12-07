@@ -1,0 +1,24 @@
+<div class="kapsayici">
+  <h1>Yapılacaklar Listem</h1>
+
+  <div class="ekleme-alani">
+    <input 
+      type="text" 
+      [(ngModel)]="yeniGorev" 
+      (keyup.enter)="gorevEkle()" 
+      placeholder="Yeni görev yaz..." 
+    />
+    <button (click)="gorevEkle()">Ekle</button>
+  </div>
+
+  <ul>
+    @for (gorev of gorevler; track $index) {
+      <li>
+        <span>{{ gorev }}</span>
+        <button class="sil-btn" (click)="gorevSil($index)">Sil</button>
+      </li>
+    } @empty {
+      <p class="bos-mesaj">Henüz bir görev eklenmedi.</p>
+    }
+  </ul>
+</div>
